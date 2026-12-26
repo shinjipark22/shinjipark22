@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=3B5BA5&height=180&section=header&text=Shinji%20Park&fontSize=64&fontColor=ffffff)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0B1F3F&height=180&section=header&text=Shinji%20Park&fontSize=64&fontColor=ffffff)
 
 ## Tech Stack
 
