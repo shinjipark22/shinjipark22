@@ -6,10 +6,10 @@
 |---|---|
 | 기간 | 2026.03 ~ 2026.10 |
 | 소속 | 세종대학교 HCC Lab 팀 연구, NAVER-AI 가치 포럼 |
-| 맡은 일 | 인터뷰 챗봇 설계와 시험, 잠재프로파일분석(LPA), 유형별 답변 작성, 설문 사이트 개발, 실험 결과 분석 |
-| 팀 공동 | 질적 코딩 |
+| 맡은 일 | 인터뷰 챗봇 설계와 시험, 잠재프로파일분석(LPA), 설문 사이트 개발, 실험 결과 분석 |
+| 팀 공동 | 질적 코딩, 유형별 답변 작성 |
 | 사용 기술 | Python, Streamlit, Gemini, NumPy, pandas |
-| 논문 | Developing a Generative AI User Typology Through LLM-Assisted Qualitative Coding and Latent Profile Analysis (공저, 투고) |
+| 논문 | 공저, 투고 |
 
 코드와 데이터는 참가자 정보 보호를 위해 공개하지 않는다.
 

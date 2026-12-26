@@ -35,7 +35,7 @@
 <tr><td>다관점 뉴스 추천<br><sub>2026.02</sub></td><td>편향을 고려한 뉴스 추천 시스템 (BITAmin)<br>뉴스 수집 Airflow 파이프라인, 언론사 편향도 라벨링</td><td>Airflow, pandas, BeautifulSoup</td><td><a href="https://github.com/shinjipark22/politics_article_recommendation">GitHub</a></td></tr>
 <tr><td>문장 윤리성 분류<br><sub>2026.01 ~ 2026.02</sub></td><td>비윤리적 문장을 분류하는 BERT 계열 모델 파인튜닝<br>KcBERT 테스트 F1 0.8747</td><td>PyTorch, transformers, datasets</td><td><a href="https://github.com/shinjipark22/text_ethics_project">GitHub</a></td></tr>
 <tr><td>일기 공감<br>피드백 API<br><sub>2026.02 ~ 2026.03</sub></td><td>일기 공감 피드백 API와 도서 추천 모듈 개발</td><td>FastAPI, OpenAI API, bge-m3, kiwipiepy</td><td><a href="https://github.com/shinjipark22/diary_empathy_project">GitHub</a></td></tr>
-<tr><td>XAI<br>수면 데이터 분석<br><sub>2025.03 ~ 2025.05</sub></td><td>수면 이상 탐지와 변수 중요도 해석 (BITAmin)<br>RandomForest 검증 F1 0.913</td><td>scikit-learn, MiniRocket, SHAP</td><td><a href="https://github.com/shinjipark22/bitamintimeseries">GitHub</a></td></tr>
+<tr><td>XAI<br>수면 데이터 분석<br><sub>2025.03 ~ 2025.05</sub></td><td>수면 이상 탐지와 변수 중요도 해석 (BITAmin)<br>RandomForest 검증 F1 0.913</td><td>scikit-learn, MiniRocket</td><td><a href="https://github.com/shinjipark22/bitamintimeseries">GitHub</a></td></tr>
 </table>
 
 ## Awards & Certificates
