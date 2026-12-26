@@ -16,17 +16,17 @@
 ## Main Projects
 
 <table>
-<tr><th width="165">프로젝트</th><th width="385">설명</th><th width="130">사용 기술</th><th width="80">링크</th></tr>
+<tr><th width="170">프로젝트</th><th width="430">설명</th><th width="170">사용 기술</th><th width="100">링크</th></tr>
 <tr><td><b>멀티 에이전트<br>건설적 논쟁 시스템</b><br><sub>2026.03 ~ 2026.07</sub></td><td>여러 AI 에이전트와 직접 논쟁하는 웹 서비스<br>AI 파트 개발, 47명 대상 실험 설계와 분석<br>일반 토론보다 상호작용 품질이 높음 (p = .036)</td><td>LangGraph, vLLM, Qwen2.5-32B, FastAPI, Streamlit</td><td><a href="https://github.com/shinjipark22/SJU-Capstone-Multi-Agent-Debater-AI">GitHub</a></td></tr>
-<tr><td><b>생성형 AI<br>사용자 유형화</b><br><sub>2026.03 ~ 2026.10</sub></td><td>AI 사용자 유형 연구 (HCC Lab, NAVER-AI 가치 포럼)<br>인터뷰 챗봇 설계, LPA, 설문 사이트 개발<br>100명 인터뷰에서 네 유형 도출, 별도 100명 평가</td><td>Streamlit, Gemini, NumPy, LPA</td><td><a href="docs/user-typology.md">연구 설명</a></td></tr>
-<tr><td><b>Mind Gym</b><br><sub>2026.01 ~ 2026.02</sub></td><td>갈등 대화 연습 서비스 (네이버클라우드 기업 프로젝트)<br>코치 모델 학습 데이터 제작, 파인튜닝, 평가<br>개입 판단 정확도 82.6%에서 90.1%로 향상</td><td>Qwen2.5-14B, LoRA, Unsloth</td><td><a href="https://github.com/shinjipark22/pro-nlp-finalproject-nlp-07">GitHub</a><br><a href="https://huggingface.co/shinjipark/Qwen2.5_14B_coach_v10">모델</a></td></tr>
-<tr><td><b>MarketSignal</b><br><sub>2026.09</sub></td><td>유행 아이템 수요 예측 서비스 (비씨카드 공모전 출품)<br>트렌드 분석 전체 (수집, 보정, 예측, 검증)<br>6개월 뒤 수요 예측 AUC 0.912 (유행 아이템만 0.756)</td><td>TimesFM, Kiwi, YouTube Data API</td><td>비공개</td></tr>
+<tr><td><b>생성형 AI<br>사용자 유형화</b><br><sub>2026.03 ~ 2026.10</sub></td><td>HCC Lab, NAVER-AI 가치 포럼 공동 연구<br>인터뷰 챗봇 설계, LPA, 설문 사이트 개발<br>100명 인터뷰에서 네 유형 도출, 별도 100명 평가</td><td>Streamlit, Gemini, NumPy, LPA</td><td><a href="docs/user-typology.md">연구 설명</a></td></tr>
+<tr><td><b>Mind Gym</b><br><sub>2026.01 ~ 2026.02</sub></td><td>갈등 대화 연습 서비스 (네이버클라우드 프로젝트)<br>코치 모델 학습 데이터 제작, 파인튜닝, 평가<br>개입 판단 정확도 82.6%에서 90.1%로 향상</td><td>Qwen2.5-14B, LoRA, Unsloth</td><td><a href="https://github.com/shinjipark22/pro-nlp-finalproject-nlp-07">GitHub</a><br><a href="https://huggingface.co/shinjipark/Qwen2.5_14B_coach_v10">모델</a></td></tr>
+<tr><td><b>MarketSignal</b><br><sub>2026.09</sub></td><td>유행 아이템 수요 예측 서비스 (비씨카드 공모전 출품)<br>트렌드 분석 전체 (수집, 보정, 예측, 검증)<br>수요 예측 AUC 0.912 (유행 아이템만 0.756)</td><td>TimesFM, Kiwi, YouTube Data API</td><td>비공개</td></tr>
 </table>
 
 ## Other Projects
 
 <table>
-<tr><th width="165">프로젝트</th><th width="385">설명</th><th width="130">사용 기술</th><th width="80">링크</th></tr>
+<tr><th width="170">프로젝트</th><th width="430">설명</th><th width="170">사용 기술</th><th width="100">링크</th></tr>
 <tr><td>수능형<br>문제 풀이 모델<br><sub>2025.12 ~ 2026.01</sub></td><td>32B 모델 SFT, RAG와 앙상블 실험<br>Public Macro F1 0.8212</td><td>Unsloth, transformers, trl, RAG</td><td><a href="https://github.com/shinjipark22/pro-nlp-generationfornlp-nlp-07">GitHub</a></td></tr>
 <tr><td>ODQA<br><sub>2025.12</sub></td><td>BM25와 bge-m3를 결합한 하이브리드 검색기 구현<br>Recall@20 0.9323</td><td>transformers, sentence-transformers, rank-bm25</td><td><a href="https://github.com/shinjipark22/pro-nlp-mrc-nlp-07">GitHub</a></td></tr>
 <tr><td>다관점 뉴스 추천<br><sub>2026.02</sub></td><td>편향을 고려한 뉴스 추천 시스템 (BITAmin)<br>뉴스 수집 Airflow 파이프라인, 언론사 편향도 라벨링</td><td>Airflow, pandas, BeautifulSoup</td><td><a href="https://github.com/shinjipark22/politics_article_recommendation">GitHub</a></td></tr>
