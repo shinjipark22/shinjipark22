@@ -18,7 +18,7 @@
 | 프로젝트 | 기간 | 설명 | 사용 기술 | 링크 |
 |---|---|---|---|---|
 | 멀티 에이전트 건설적 논쟁 시스템 | 2026.03 ~ 2026.07 | AI 에이전트들과 직접 논쟁하는 웹 서비스의 AI 파트를 만들고 47명 실험을 설계해 분석했다. 건설적 논쟁의 상호작용 품질이 일반 토론보다 높았다(p = .036). | LangGraph, vLLM, Qwen2.5-32B, FastAPI, Streamlit | [GitHub](https://github.com/shinjipark22/SJU-Capstone-Multi-Agent-Debater-AI) |
-| 생성형 AI 사용자 유형화 | 2026.03 ~ 2026.10 | HCC Lab, NAVER-AI 가치 포럼 공동 연구. 인터뷰 챗봇을 설계해 100명의 사용 경험을 모으고 잠재프로파일분석으로 유형 네 개를 도출했다. | Streamlit, Gemini, NumPy, LPA | 비공개 |
+| 생성형 AI 사용자 유형화 | 2026.03 ~ 2026.10 | HCC Lab, NAVER-AI 가치 포럼 공동 연구. 인터뷰 챗봇을 설계해 100명의 사용 경험을 모으고 잠재프로파일분석으로 유형 네 개를 도출했다. 유형별 답변을 작성해 새로운 100명의 평가로 비교했다. | Streamlit, Gemini, NumPy, LPA | [연구 설명](docs/user-typology.md) |
 | Mind Gym | 2026.01 ~ 2026.02 | 네이버클라우드 기업 프로젝트. 말하기 어려운 상황을 AI와 연습하는 서비스의 코치 모델을 맡았다. 학습 데이터를 직접 만들어 개입 판단 정확도를 82.6%에서 90.1%로 높였다. | Qwen2.5-14B, LoRA, Unsloth | [GitHub](https://github.com/shinjipark22/pro-nlp-finalproject-nlp-07), [모델](https://huggingface.co/shinjipark/Qwen2.5_14B_coach_v10) |
 | MarketSignal | 2026.09 | 비씨카드 소비데이터 공모전 출품작. 유튜브와 네이버 검색 데이터로 유행 아이템의 6개월 뒤 수요를 예측하는 트렌드 분석을 맡았다. AUC 0.912, 유행 아이템만 보면 0.756. | TimesFM, Kiwi, YouTube Data API | 비공개 |
 | 수능형 문제 풀이 모델 | 2025.12 ~ 2026.01 | DeepSeek Distill Qwen2.5 32B를 SFT로 학습하고 Wikipedia RAG와 hard voting 앙상블을 실험했다. Public Macro F1 0.8212. | Unsloth, transformers, trl, RAG | [GitHub](https://github.com/shinjipark22/pro-nlp-generationfornlp-nlp-07) |
